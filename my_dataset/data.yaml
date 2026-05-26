@@ -1,0 +1,9 @@
+path: C:/KHAN/Labs/KTs/YOLO/my_dataset
+train: images/train
+val: images/val
+
+nc: 3
+names:
+  0: gorilla
+  1: leopard
+  2: penguin
